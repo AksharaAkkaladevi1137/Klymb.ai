@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Klymb Claude AI Engineer Bootcamp: Starter Kit
 
 Everything you need for the 10-day course: starter code, sample data and a self-check.
@@ -70,3 +71,6 @@ To go back to practice mode, delete the key from `.env`.
 | `429` or `529` errors | Too many requests or the service is busy. Wait a minute and run again. |
 | `NotImplementedError: Finish TODO 2` | You haven't filled in that TODO yet. |
 | `KeyError` when loading a prompt file | Your prompt contains `{` or `}`. Only `{ticket}` may use curly brackets. |
+=======
+# Klymb.ai
+>>>>>>> 081fc8fdb9668d00b8310f241bd86149892f80f1
